@@ -115,10 +115,10 @@ and I'm building my path toward <strong>Linux administration, infrastructure ope
   srcset="./assets/study/redhat-dark.svg"><source media="(prefers-color-scheme: light)"
   srcset="./assets/study/redhat-light.svg"><img src="./assets/study/redhat-dark.svg"
   alt="RHCSA, Red Hat" width="120" height="132"></picture></a>
-<a href="https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"><picture><source media="(prefers-color-scheme: dark)"
-  srcset="./assets/study/cisco-dark.svg"><source media="(prefers-color-scheme: light)"
-  srcset="./assets/study/cisco-light.svg"><img src="./assets/study/cisco-dark.svg"
-  alt="CCNA, Cisco" width="120" height="132"></picture></a>
+<a href="https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/"><picture><source media="(prefers-color-scheme: dark)"
+  srcset="./assets/study/kubernetes-dark.svg"><source media="(prefers-color-scheme: light)"
+  srcset="./assets/study/kubernetes-light.svg"><img src="./assets/study/kubernetes-dark.svg"
+  alt="CKAD, Kubernetes" width="120" height="132"></picture></a>
 <a href="https://www.python.org"><picture><source media="(prefers-color-scheme: dark)"
   srcset="./assets/study/python-dark.svg"><source media="(prefers-color-scheme: light)"
   srcset="./assets/study/python-light.svg"><img src="./assets/study/python-dark.svg"
