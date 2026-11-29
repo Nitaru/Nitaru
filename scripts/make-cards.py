@@ -55,7 +55,7 @@ PROJECTS = [  # key, repo url, icon, brand colour, title, summary, tech chips, m
      "VPC, bastion and Auto Scaling web tier on AWS",
      ["Terraform", "S3 state", "ALB", "Auto Scaling", "Checkov", "tflint"],
      [("37", "resources applied"), ("11/11", "live checks"), ("102 s", "self-heal")],
-     "A VPC with public and private subnets, a bastion limited to one admin address and an Auto Scaling web tier behind an Application Load Balancer, written as Terraform modules with remote state in S3. Applied to a real account (37 resources), verified from outside (11 checks), tested by killing an instance (capacity back in 102 s, 5.2% of requests failed meanwhile), then destroyed. Five CloudWatch alarms, proven by breaking the service on purpose. Checkov, tflint and 17 offline module tests run in CI."),
+     "A VPC with public and private subnets, a bastion limited to one admin address and an Auto Scaling web tier behind an Application Load Balancer, written as Terraform modules with remote state in S3. Applied to a real account (37 resources), verified from outside (11 checks), tested by killing an instance (capacity back in 102 s, 5.2% of requests failed meanwhile), then destroyed. Five CloudWatch alarms, proven by breaking the service on purpose. Checkov, tflint and 20 offline module tests run in CI."),
     ("kubernetes", "https://github.com/Nitaru/Kubernetes-Hands-On", "kubernetes", "#326CE5", "Kubernetes Hands-On",
      "Production-style platform on a 3-node kind cluster",
      ["Helm", "Argo CD", "Prometheus SLOs", "Calico", "Argo Rollouts", "chaos tests"],
