@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/header/header-light.svg">
-    <img alt="Nika Tolordava. Linux, infrastructure and SRE." src="./assets/header/header-dark.svg" width="100%">
+    <img alt="Nika Tolordava. Cloud Infrastructure Engineer." src="./assets/header/header-dark.svg" width="100%">
   </picture>
 </a>
 
@@ -45,9 +45,9 @@
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/heading-intro-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/heading-intro-light.svg"><img src="./assets/cards/heading-intro-dark.svg" width="100%" alt="Hi, I&#x27;m Nika 🧢"></picture></h3>
 
 <p align="center">
-Support engineer (L2) at <strong>Virtuozzo</strong> in Tbilisi and Computer Science student at Ilia State University (graduating 2027).
+Cloud infrastructure engineer: L2 technical support engineer at <strong>Virtuozzo</strong> in Tbilisi and Computer Science student at Ilia State University (graduating 2027).
 Since March 2026 I investigate incidents on production cloud and storage clusters built on Linux, KVM and OpenStack,
-and I'm building my path toward <strong>Linux administration, infrastructure operations and SRE/DevOps-style work</strong>.
+and I build and test platform infrastructure (Kubernetes, Argo CD, Prometheus, Terraform, Ansible), aiming at <strong>Platform and SRE roles</strong>.
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/heading-daily-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/heading-daily-light.svg"><img src="./assets/cards/heading-daily-dark.svg" width="100%" alt="What I do day to day"></picture></h3>
@@ -73,7 +73,7 @@ and I'm building my path toward <strong>Linux administration, infrastructure ope
 </p>
 
 <p align="center">
-<a href="https://github.com/Nitaru/AWS-Terraform-Hands-On"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/project-terraform-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/project-terraform-light.svg"><img src="./assets/cards/project-terraform-dark.svg" width="100%" alt="AWS Terraform Hands-On. A VPC with public and private subnets, a bastion limited to one admin address and an Auto Scaling web tier behind an Application Load Balancer, written as Terraform modules with remote state in S3. Applied to a real account (37 resources), verified from outside (11 checks), tested by killing an instance (capacity back in 102 s, 5.2% of requests failed meanwhile), then destroyed. Five CloudWatch alarms, proven by breaking the service on purpose, with email delivery tested live. Checkov, tflint and 21 offline module tests run in CI; every pull request gets a terraform plan through GitHub OIDC (no stored keys) and an Infracost price."></picture></a>
+<a href="https://github.com/Nitaru/AWS-Terraform-Hands-On"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/project-terraform-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/project-terraform-light.svg"><img src="./assets/cards/project-terraform-dark.svg" width="100%" alt="AWS Terraform Hands-On. A VPC with public and private subnets, a bastion limited to one admin address and an Auto Scaling web tier behind an Application Load Balancer, written as Terraform modules with remote state in S3. Applied to a real account (46 resources), verified from outside (11 checks), tested by killing an instance (capacity back in 102 s, 5.2% of requests failed meanwhile), then destroyed. Five CloudWatch alarms, proven by breaking the service on purpose, with email delivery tested live. Checkov, tflint and 21 offline module tests run in CI; every pull request gets a terraform plan through GitHub OIDC (no stored keys) and an Infracost price."></picture></a>
 </p>
 
 <p align="center">
@@ -89,7 +89,7 @@ and I'm building my path toward <strong>Linux administration, infrastructure ope
 </p>
 
 <p align="center">
-<a href="https://nitaru.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/project-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/project-portfolio-light.svg"><img src="./assets/cards/project-portfolio-dark.svg" width="100%" alt="Portfolio site. My portfolio site, with the same projects and write-ups."></picture></a>
+<a href="https://github.com/Nitaru/tfdrift"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/project-tfdrift-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/project-tfdrift-light.svg"><img src="./assets/cards/project-tfdrift-dark.svg" width="100%" alt="tfdrift. A Go CLI that lists AWS resources carrying a project's tag but missing from every Terraform state file, built after an interrupted apply left a billing NAT gateway. One read-only Resource Groups Tagging API query, table tests for each matching rule, a fake API for pagination, CI exit codes. Checked against a live 46-resource stack: two false orphans found and fixed, and the original orphaned NAT gateway caught when replayed. Also measured that deleted EC2 resources stay in the Tagging API for over 90 minutes after a destroy."></picture></a>
 </p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/heading-numbers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/cards/heading-numbers-light.svg"><img src="./assets/cards/heading-numbers-dark.svg" width="100%" alt="By the numbers"></picture></h3>
